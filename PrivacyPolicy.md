@@ -1,4 +1,4 @@
-# Arkadia Bot – Privacy Policy
+# Arkadia Discord Bot – Privacy Policy
 
 **Last updated: December 11, 2026**
 
